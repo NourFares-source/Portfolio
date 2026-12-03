@@ -242,7 +242,7 @@
         <!-- HEADER / CONTACT INFO -->
         <header>
             <h1>Nour Fares</h1>
-            <p class="subtitle">AI & Machine Learning Engineer</p>
+            <p class="subtitle">AI &amp; Machine Learning Engineer</p>
             <div class="contact-info">
                 <a href="mailto:faresnour089@gmail.com" class="contact-item">
                     <i class="fa-solid fa-envelope"></i> faresnour089@gmail.com
@@ -258,14 +258,14 @@
 
         <!-- DEEP LEARNING & TOOLS -->
         <section>
-            <h2>Deep Learning & Tools</h2>
+            <h2>Deep Learning &amp; Tools</h2>
             <div class="skills-grid">
-                <div class="skill-card">LangChain & LangGraph</div>
+                <div class="skill-card">LangChain &amp; LangGraph</div>
                 <div class="skill-card">Artificial Neural Networks (ANNs)</div>
                 <div class="skill-card">Convolutional Neural Networks (CNNs)</div>
                 <div class="skill-card">Recurrent Neural Networks (RNNs)</div>
                 <div class="skill-card">Machine Learning Models</div>
-                <div class="skill-card">PyTorch & TensorFlow</div>
+                <div class="skill-card">PyTorch &amp; TensorFlow</div>
             </div>
             <div style="margin-top: 1rem; text-align: center;">
                 <a href="https://github.com/NourFares-source/DeepLearning" target="_blank" rel="noopener noreferrer" class="btn">
@@ -276,12 +276,12 @@
 
         <!-- FEATURED & DEPLOYED APPS -->
         <section>
-            <h2>Live AI Applications</h2>
+            <h2>AI Applications &amp; Systems</h2>
             <div class="project-grid">
 
                 <div class="project-card featured">
                     <div>
-                        <span class="badge">Multi-Tenant AI & Analytics</span>
+                        <span class="badge">Multi-Tenant AI &amp; Analytics</span>
                         <h3>📊 ShopPulse AI</h3>
                         <p>Multi-tenant order analytics platform and AI copilot with strict <code>tenant_id</code> isolation, a TypeScript MCP tool server, PHP 8.4 gateway guardrails &amp; token metering, Recharts telemetry, and automated E2E tests.</p>
                         <div class="tech-tags">
@@ -300,20 +300,48 @@
                         <a href="https://github.com/NourFares-source/Shoppulse-ai" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                             <i class="fa-brands fa-github"></i> Code
                         </a>
-                        <button type="button" class="btn btn-secondary" onclick="toggleDemoVideo()" aria-expanded="false" aria-controls="shoppulse-video-panel">
+                        <button type="button" class="btn btn-secondary" onclick="toggleVideoPanel('shoppulse-video-panel', 'shoppulse-demo-video', this)" aria-expanded="false" aria-controls="shoppulse-video-panel">
                             <i class="fa-solid fa-circle-play"></i> Fallback Video
                         </button>
                     </div>
 
                     <div id="shoppulse-video-panel" class="video-panel">
                         <video id="shoppulse-demo-video" controls preload="metadata">
-                            <source src="https://raw.githubusercontent.com/NourFares-source/Shoppulse-ai/main/demo/demoVid.mp4" type="video/mp4">
+                            <source src="./demos/demoVid.mp4" type="video/mp4">
                             Your browser does not support embedded video. Watch it directly at
-                            <a href="https://github.com/NourFares-source/Shoppulse-ai/blob/main/demo/demoVid.mp4" target="_blank" rel="noopener noreferrer">demo/demoVid.mp4</a>.
+                            <a href="./demos/demoVid.mp4" target="_blank" rel="noopener noreferrer">demos/demoVid.mp4</a>.
                         </video>
                         <p class="video-note">
-                            Fallback walkthrough video (<code>demo/demoVid.mp4</code>) —
-                            <a href="https://github.com/NourFares-source/Shoppulse-ai/blob/main/demo/demoVid.mp4" target="_blank" rel="noopener noreferrer" style="color: var(--accent-color);">open on GitHub</a>.
+                            Fallback walkthrough video (<code>demos/demoVid.mp4</code>) —
+                            <a href="https://github.com/NourFares-source/Shoppulse-ai/blob/main/demo/demoVid.mp4" target="_blank" rel="noopener noreferrer" style="color: var(--accent-color);">source on Shoppulse-ai</a>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div>
+                        <span class="badge">Shopping Automation</span>
+                        <h3>🛍️ Lebanese Shopping Agency AI</h3>
+                        <p>End-to-end Telegram shopping assistant and Streamlit operations dashboard for Shein &amp; AliExpress orders with cart screenshot verification and automated CI.</p>
+                    </div>
+
+                    <div class="card-actions">
+                        <a href="https://github.com/NourFares-source/shein-bot-ai" target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                        <button type="button" class="btn btn-secondary" onclick="toggleVideoPanel('shein-video-panel', 'shein-demo-video', this)" aria-expanded="false" aria-controls="shein-video-panel">
+                            <i class="fa-solid fa-circle-play"></i> Demo Video
+                        </button>
+                    </div>
+
+                    <div id="shein-video-panel" class="video-panel">
+                        <video id="shein-demo-video" controls preload="metadata">
+                            <source src="./demos/agency-demo%20.mp4" type="video/mp4">
+                            Your browser does not support embedded video. Watch it directly at
+                            <a href="./demos/agency-demo%20.mp4" target="_blank" rel="noopener noreferrer">demos/agency-demo .mp4</a>.
+                        </video>
+                        <p class="video-note">
+                            Walkthrough video (<code>demos/agency-demo .mp4</code>).
                         </p>
                     </div>
                 </div>
@@ -377,12 +405,12 @@
     </div>
 
     <script>
-        function toggleDemoVideo() {
-            const panel = document.getElementById('shoppulse-video-panel');
-            const video = document.getElementById('shoppulse-demo-video');
-            const button = document.querySelector('[aria-controls="shoppulse-video-panel"]');
-            const isOpen = panel.classList.toggle('open');
+        function toggleVideoPanel(panelId, videoId, button) {
+            const panel = document.getElementById(panelId);
+            const video = document.getElementById(videoId);
+            if (!panel) return;
 
+            const isOpen = panel.classList.toggle('open');
             if (button) {
                 button.setAttribute('aria-expanded', String(isOpen));
             }
