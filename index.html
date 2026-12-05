@@ -281,6 +281,44 @@
 
                 <div class="project-card featured">
                     <div>
+                        <span class="badge">Vision AI &amp; Gamified Quests</span>
+                        <h3>⚔️ QuestForge AI</h3>
+                        <p>Gamified daily offline quest platform with a 7:00 AM–6:00 PM screen-time curfew lock, multimodal vision photo verification (<code>qwen/qwen3.8-27b</code>), SHA-256 duplicate-hash anti-cheat, 2-attempt retry logic, Top-50 XP leaderboard, TypeScript MCP server, PHP 8.4 API, and Python E2E tests.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">MySQL 8.0</span>
+                            <span class="tech-tag">TypeScript MCP</span>
+                            <span class="tech-tag">PHP 8.4</span>
+                            <span class="tech-tag">React + Tailwind</span>
+                            <span class="tech-tag">Vision AI</span>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <a href="https://nourfares-source.github.io/questforge-ai/" target="_blank" rel="noopener noreferrer" class="btn">
+                            <i class="fa-solid fa-up-right-from-square"></i> Live Demo
+                        </a>
+                        <a href="https://github.com/NourFares-source/questforge-ai" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                            <i class="fa-brands fa-github"></i> Code
+                        </a>
+                        <button type="button" class="btn btn-secondary" onclick="toggleVideoPanel('questforge-video-panel', 'questforge-demo-video', this)" aria-expanded="false" aria-controls="questforge-video-panel">
+                            <i class="fa-solid fa-circle-play"></i> Demo Video
+                        </button>
+                    </div>
+
+                    <div id="questforge-video-panel" class="video-panel">
+                        <video id="questforge-demo-video" controls preload="metadata">
+                            <source src="./demos/questforge-demo.mp4" type="video/mp4">
+                            Your browser does not support embedded video. Watch it directly at
+                            <a href="./demos/questforge-demo.mp4" target="_blank" rel="noopener noreferrer">demos/questforge-demo.mp4</a>.
+                        </video>
+                        <p class="video-note">
+                            Walkthrough video (<code>demos/questforge-demo.mp4</code>).
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-card featured">
+                    <div>
                         <span class="badge">Multi-Tenant AI &amp; Analytics</span>
                         <h3>📊 ShopPulse AI</h3>
                         <p>Multi-tenant order analytics platform and AI copilot with strict <code>tenant_id</code> isolation, a TypeScript MCP tool server, PHP 8.4 gateway guardrails &amp; token metering, Recharts telemetry, and automated E2E tests.</p>
